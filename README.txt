@@ -1,32 +1,8 @@
-Massively by HTML5 UP
-html5up.net | @ajlkn
-Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+Caso 1. Análisis de diagnóstico y perfilamiento de los datos
+Se definió como objetivo identificar el modo de envío más utilizado y el que genera mayores ganancias en la comercialización de productos tecnológicos, de oficina y muebles en Estados Unidos. Para ello, se trabajó con una base de datos de ventas que contenía información sobre productos, clientes, ubicación geográfica, fechas, montos de ventas, descuentos y ganancias. Posteriormente, se realizó un proceso de diagnóstico y limpieza, mediante la identificación de errores, revisión de duplicados y valores atípicos, así como la eliminación de variables irrelevantes para el análisis. También se transformaron algunas variables para facilitar su interpretación y visualización. Finalmente, mediante Power BI se desarrolló un dashboard interactivo que permitió identificar que el envío estándar (standard) era el más utilizado y el que generaba mayores ganancias. 
 
+Caso 2. Modelamiento de datos mediante el modelo constelación
+El objetivo del caso fue determinar cuál categoría de productos genera mayores ventas en colones, mediante una comparación entre los tipos de tiendas. Para ello, se utilizó una base de datos con dos tablas de hechos (Fact Sales y Fact OnlineSales) y distintas dimensiones. Posteriormente, se desarrolló un modelo en Power BI, estableciendo las relaciones entre las tablas seleccionadas. En cuanto a la preparación de los datos, se revisaron los espacios nulos, los tipos de variables y las categorías, realizando los ajustes necesarios sin eliminar información que pudiera ser relevante. Finalmente, se desarrolló un dashboard interactivo mediante técnicas de Storytelling, orientado a comparar los montos de ventas de ambas modalidades e identificar las categorías con mayor participación comercial.
 
-This is Massively, a text-heavy, article-oriented design built around a huge background
-image (with a new parallax implementation I'm testing) and scroll effects (powered by
-Scrollex). A *slight* departure from all the one-pagers I've been doing lately, but one
-that fulfills a few user requests and makes use of some new techniques I've been wanting
-to try out. Enjoy it :)
-
-Demo images* courtesy of Unsplash, a radtastic collection of CC0 (public domain) images
-you can use for pretty much whatever.
-
-(* = not included)
-
-AJ
-aj@lkn.io | @ajlkn
-
-
-Credits:
-
-	Demo Images:
-		Unsplash (unsplash.com)
-
-	Icons:
-		Font Awesome (fontawesome.io)
-
-	Other:
-		jQuery (jquery.com)
-		Scrollex (github.com/ajlkn/jquery.scrollex)
-		Responsive Tools (github.com/ajlkn/responsive-tools)
+Caso 3. Análisis del comportamiento temporal y pronóstico de ventas
+Se planteó analizar cómo se comportan las ventas a lo largo del tiempo y qué tendencia presentan para los próximos meses. Para ello, se utilizó la base de datos de ventas, realizando una revisión inicial de posibles errores y duplicados, así como la eliminación de la variable país y la creación de nuevas variables correspondientes al año y mes de las órdenes. Posteriormente, se diseñaron distintas visualizaciones en Power BI para analizar los indicadores generales de ventas y ganancias, el comportamiento por categoría de producto, la distribución de los montos de venta y la relación entre ventas y ganancias. Asimismo, se incorporó un análisis mensual y una proyección de ventas a tres meses, considerando las limitaciones de información disponible. Esto permitió identificar patrones temporales y explorar posibles tendencias, aunque se recomenienda utilizar modelos de series de tiempo como ARIMA o SARIMA para fortalecer futuros pronósticos.
